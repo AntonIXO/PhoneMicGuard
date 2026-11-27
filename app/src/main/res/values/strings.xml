@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PhoneMicGuard</string>
+    <string name="app_subtitle">外接耳机收音保护</string>
+    <string name="xposed_description">插入 3.5mm 或 Type-C 有线耳机时强制使用手机内置麦克风收音，可选同步屏蔽蓝牙耳机麦与游戏防降音质模式，并支持实时查看蓝牙编码、采样率与位深（Android 10–16）。</string>
+
+    <!-- Home Hero Status -->
+    <string name="hero_checking_title">正在检查运行状态…</string>
+    <string name="hero_checking_sub">正在连接系统音频框架</string>
+    <string name="hero_active_title">手机麦克风保护中</string>
+    <string name="hero_active_sub">已接管系统收音路由，自动保持手机内置麦克风收音</string>
+    <string name="hero_paused_title">保护已暂停</string>
+    <string name="hero_paused_sub">已恢复系统默认收音行为，开启右侧开关即可重新接管</string>
+    <string name="hero_inactive_title">尚未激活系统框架</string>
+    <string name="hero_inactive_sub">点此查看完全 Root / 临时 Root / LSPatch 启用指引</string>
+    <string name="hero_self_only_title">未检测到系统框架响应</string>
+    <string name="hero_self_only_sub">请确认在 LSPosed 中勾选「系统框架 (system)」后重启或软重启</string>
+
+    <!-- Home Sections -->
+    <string name="section_wired_rules">有线耳机收音规则</string>
+    <string name="section_bt_rules">蓝牙耳机收音规则</string>
+    <string name="section_tools">系统与工具</string>
+
+    <!-- Wired Settings Copy -->
+    <string name="setting_35mm_title">3.5mm 有线耳机</string>
+    <string name="setting_35mm_desc">拦截 3.5mm 及模拟 Type-C 耳机自带麦克风，保留正常听音</string>
+
+    <string name="setting_35mm_downgrade_title">识别为无麦耳机（推荐）</string>
+    <string name="setting_35mm_downgrade_desc">同步修正状态栏与微信/游戏识别状态，不影响线控按键</string>
+
+    <string name="setting_usb_title">Type-C 数字耳机与转接线</string>
+    <string name="setting_usb_desc">拦截数字耳机与 DAC 小尾巴麦克风，同时解决无麦耳机插小尾巴静音</string>
+
+    <string name="setting_pure_usb_title">同时屏蔽纯 USB 外置麦克风</string>
+    <string name="setting_pure_usb_desc">默认关闭，避免影响大疆、罗德等无放音功能的独立外接麦</string>
+
+    <!-- Bluetooth Settings Copy -->
+    <string name="setting_bt_mic_title">屏蔽蓝牙耳机麦克风</string>
+    <string name="setting_bt_mic_desc">屏蔽经典蓝牙与 LE Audio 耳机麦，改用手机内置麦收音，保留正常听音</string>
+
+    <string name="setting_bt_keep_a2dp_title">游戏防降音质模式（强保立体声）</string>
+    <string name="setting_bt_keep_a2dp_desc">非蜂窝通话时阻止切入低音质 SCO，强保 A2DP 立体声；蜂窝来电自动放行（部分语音软件人声可能切回听筒）</string>
+
+    <string name="setting_hot_toggle_title">开关即时生效</string>
+    <string name="setting_hot_toggle_desc">切换上方设置后尽量直接同步，无需重新插拔或重连耳机</string>
+
+    <!-- Secondary Navigation Entries -->
+    <string name="nav_monitor_title">音频监测与收音实测</string>
+    <string name="nav_monitor_desc">查看蓝牙编码采样率与设备列表，轻敲麦克风验证收音来源</string>
+
+    <string name="nav_diagnostics_title">系统诊断与拦截日志</string>
+    <string name="nav_diagnostics_desc">查看框架挂载状态、拦截统计数据与事件日志，支持一键复制</string>
+
+    <string name="nav_advanced_title">高级与兼容模式</string>
+    <string name="nav_advanced_desc">LSPatch 单应用降级模式、详细调试日志与使用帮助</string>
+
+    <!-- Audio Monitor Page -->
+    <string name="title_monitor">音频监测与收音实测</string>
+    <string name="monitor_tap_guide">连接耳机后点击下方按钮，分别轻敲“手机底部麦克风”与“耳机麦克风”，观察音量条跳动和实际收音设备即可确认。</string>
+    <string name="btn_start_mic_test">开始实时监测</string>
+    <string name="btn_stop_mic_test">停止监测</string>
+    <string name="btn_record_playback">录 3 秒并回放</string>
+    <string name="mic_routed_idle">等待开始测试</string>
+    <string name="label_input_devices">输入设备（麦克风）</string>
+    <string name="label_output_devices">输出设备（放音）</string>
+
+    <!-- Diagnostics Page -->
+    <string name="title_diagnostics">系统诊断与日志</string>
+    <string name="btn_ping_system">重新探测</string>
+    <string name="btn_copy_diagnostics">复制报告</string>
+
+    <!-- Advanced Settings Page -->
+    <string name="title_advanced">高级与兼容模式</string>
+    <string name="switch_app_fallback_title">App 侧降级模式</string>
+    <string name="switch_app_fallback_summary">适用于 LSPatch 或单应用作用域（无法注入系统框架时备用），仅作用于标准 Java 录音应用</string>
+    <string name="switch_app_filter_title">隐藏应用层外接输入列表</string>
+    <string name="switch_app_filter_summary">在降级模式下从应用查询结果中隐藏被屏蔽的耳机麦，不影响放音</string>
+    <string name="switch_verbose_log_title">详细调试日志</string>
+    <string name="switch_verbose_log_summary">记录每次音频设备连接与过滤详情，便于排查特定机型兼容性</string>
+
+    <!-- Activation Guide -->
+    <string name="guide_title">如何激活 PhoneMicGuard</string>
+    <string name="guide_full_root_title">完全 Root（Magisk / KernelSU / APatch）</string>
+    <string name="guide_full_root_body">打开 LSPosed 管理器 → 启用「PhoneMicGuard」→ 仅勾选「系统框架 (system)」→ 重启手机即可全局生效。</string>
+    <string name="guide_temp_root_title">临时 Root 机型（注意请勿硬重启）</string>
+    <string name="guide_temp_root_body">在 LSPosed 启用「PhoneMicGuard」并勾选「系统框架 (system)」后，请执行「软重启（重启用户空间）」以激活模块，避免整机重启丢失临时 Root。</string>
+    <string name="guide_lspatch_title">免 Root / LSPatch 降级使用</string>
+    <string name="guide_lspatch_body">将 PhoneMicGuard 通过 LSPatch 嵌入目标聊天或录音 App，并保持「高级与兼容模式 → App 侧降级模式」开启。注意该模式仅对标准 Java 录音有效，无法覆盖游戏 Native 语音与蜂窝通话。</string>
+    <string name="btn_got_it">我知道了</string>
+</resources>

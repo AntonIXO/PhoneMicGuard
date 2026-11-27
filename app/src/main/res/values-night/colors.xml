@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Refined Material 3 Brand Palette (Dark) -->
+    <color name="md_primary">#99BBFF</color>
+    <color name="md_on_primary">#002A78</color>
+    <color name="md_primary_container">#163B8A</color>
+    <color name="md_on_primary_container">#DCE7FF</color>
+
+    <color name="md_secondary">#A5C5E2</color>
+    <color name="md_secondary_container">#243D52</color>
+    <color name="md_on_secondary_container">#D5E6F7</color>
+
+    <color name="md_surface">#0F141C</color>
+    <color name="md_surface_card">#181F2B</color>
+    <color name="md_surface_subtle">#202938</color>
+    <color name="md_outline_subtle">#2A3547</color>
+    <color name="md_text_primary">#F1F5F9</color>
+    <color name="md_text_secondary">#94A3B8</color>
+
+    <!-- Semantic Tonal Badges -->
+    <color name="status_ok_bg">#133123</color>
+    <color name="status_ok_fg">#7CE0A6</color>
+    <color name="status_ok_accent">#4ADE80</color>
+
+    <color name="status_paused_bg">#1E2633</color>
+    <color name="status_paused_fg">#94A3B8</color>
+
+    <color name="status_warn_bg">#36260E</color>
+    <color name="status_warn_fg">#FCD37D</color>
+
+    <color name="status_err_bg">#3B181A</color>
+    <color name="status_err_fg">#FCA5A5</color>
+
+    <color name="status_bt_bg">#152B4F</color>
+    <color name="status_bt_fg">#8AB4F8</color>
+
+    <color name="log_surface_bg">#0B0F17</color>
+    <color name="log_surface_fg">#CBD5E1</color>
+</resources>

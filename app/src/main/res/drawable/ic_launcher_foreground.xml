@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Built-in phone microphone glyph inside adaptive icon safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28c-4.97,0 -9,4.03 -9,9v18c0,4.97 4.03,9 9,9s9,-4.03 9,-9V37C63,32.03 58.97,28 54,28z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M69,55c0,8.28 -6.72,15 -15,15s-15,-6.72 -15,-15h-5c0,10.22 7.62,18.67 17.5,19.86V82h5v-7.14C66.38,73.67 74,65.22 74,55H69z" />
+    <path
+        android:fillColor="#90CAF9"
+        android:pathData="M29,48c0,-13.81 11.19,-25 25,-25s25,11.19 25,25h4c0,-16.02 -12.98,-29 -29,-29S25,31.98 25,48H29z" />
+</vector>
