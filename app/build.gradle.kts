@@ -13,7 +13,7 @@ val keystoreProps = Properties().apply {
 
 android {
     namespace = "io.github.dopoil.phonemicguard"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "io.github.dopoil.phonemicguard"
