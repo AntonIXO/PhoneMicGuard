@@ -30,11 +30,8 @@ jobs:
         with:
           packages: platform-tools
 
-      - name: Check preview SDK packages
-        run: sdkmanager --list --channel=3 | grep -Ei "platforms;android-(37|Cinnamon)|Cinnamon Bun" || true
-
       - name: Install Android platform
-        run: sdkmanager --channel=3 "platforms;android-37"
+        run: sdkmanager --channel=3 "platforms;android-37.0"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
